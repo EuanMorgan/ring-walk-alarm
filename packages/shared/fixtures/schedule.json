@@ -1,0 +1,110 @@
+{
+  "when": "30d",
+  "from": "2026-12-13",
+  "to": "2027-01-11",
+  "truncated": false,
+  "as_of": "2026-12-13T01:08:45Z",
+  "url": "https://boxerbook.com/schedule",
+  "attribution": {
+    "source": "Boxerbook",
+    "license": "Boxerbook data terms",
+    "terms": "https://boxerbook.com/terms#data",
+    "url": "https://boxerbook.com/schedule"
+  },
+  "events": [
+    {
+      "id": 21043,
+      "date": "2026-12-19",
+      "start_utc": "2026-12-20T03:00:00Z",
+      "venue": null,
+      "city": "San Francisco",
+      "country": "US",
+      "promoter": "Top Rank",
+      "url": "https://boxerbook.com/events/21043/haney-paro",
+      "broadcasts": [
+        { "platform": "DAZN", "region": "UK", "url": "https://example.test/dazn-uk" },
+        { "platform": "DAZN", "region": "UK", "url": "https://example.test/dazn-uk-duplicate" },
+        { "platform": "DAZN", "region": "US", "url": "https://example.test/dazn-us" },
+        { "platform": "Sky Sports", "region": "gb", "url": "https://example.test/sky" }
+      ],
+      "bouts": [
+        {
+          "id": 1,
+          "a": { "name": "Devin Haney" },
+          "b": { "name": "Liam Paro" },
+          "display": ["a", "b"],
+          "scheduled_rounds": 12,
+          "title_text": "WBO welterweight title",
+          "main_event": true,
+          "division": "wel"
+        },
+        {
+          "id": 2,
+          "a": { "name": "Abel Ramos" },
+          "b": { "name": "Brian Norman Jr." },
+          "display": ["a", "b"],
+          "scheduled_rounds": 10,
+          "division": "wel"
+        },
+        {
+          "id": 3,
+          "a": { "name": "Guillermo Gutierrez" },
+          "b": { "name": "Jordan Roach" },
+          "display": ["b", "a"],
+          "scheduled_rounds": 8,
+          "division": "wel"
+        }
+      ]
+    },
+    {
+      "id": 9001,
+      "date": "2026-07-18",
+      "start_utc": "2026-07-18T02:00:00Z",
+      "city": "London",
+      "country": "GB",
+      "broadcasts": [{ "platform": "DAZN", "region": "UK", "url": null }],
+      "bouts": [
+        {
+          "id": 11,
+          "a": { "name": "Sam Test" },
+          "b": { "name": "Jo Test" },
+          "display": ["a", "b"],
+          "scheduled_rounds": 12,
+          "main_event": true
+        }
+      ]
+    },
+    {
+      "id": 9002,
+      "date": "2026-12-13",
+      "city": "Norwich",
+      "country": "GB",
+      "broadcasts": [],
+      "bouts": [
+        {
+          "id": 21,
+          "a": { "name": "Pat Local" },
+          "b": { "name": "Riley Club" },
+          "scheduled_rounds": 6
+        }
+      ]
+    },
+    {
+      "id": 9003,
+      "date": "2026-12-20",
+      "start_utc": "2026-12-20T02:00:00Z",
+      "city": "Las Vegas",
+      "country": "US",
+      "broadcasts": [{ "platform": "TNT Sports", "region": "US", "url": "https://example.test/tnt" }],
+      "bouts": [
+        {
+          "id": 31,
+          "a": { "name": "US Only" },
+          "b": { "name": "Broadcast" },
+          "scheduled_rounds": 10,
+          "main_event": true
+        }
+      ]
+    }
+  ]
+}
